@@ -9,7 +9,9 @@
  * Buildroot is the target build system
 
 ## OPEN SOURCE PROJECTS
-* [Buildroot](https://git.busybox.net/buildroot)
+* [Buildroot](https://buildroot.org/)
+* [Busybox](https://git.busybox.net/buildroot)
+* [wpa_supplicant](https://w1.fi/wpa_supplicant/)
 
 ## PREVIOUS CONTENT 
 * Socket server application
