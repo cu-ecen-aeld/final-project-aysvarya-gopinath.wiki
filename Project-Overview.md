@@ -1,7 +1,9 @@
 ## OVERVIEW
+### Remote System Monitoring Dashboard
 
 
-## PROJECT GOALS AND MOTIVATION 
+
+## BLOCK DIAGRAM
 
 
 
@@ -32,7 +34,7 @@ N/A
 
 ## SOURCE ORGANIZATION
 * [Build system](https://github.com/cu-ecen-aeld/final-project-aysvarya-gopinath)
-* Source code
+* [Source code](https://github.com/aysvarya-gopinath/aesd_final_project)
 
 
 
