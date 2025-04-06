@@ -6,7 +6,7 @@
 * Raspberry Pi 3B
 
 ## BUILD SYSTEM
- * Buildroot[Buildroot](https://git.busybox.net/buildroot)
+ * [Buildroot](https://git.busybox.net/buildroot)
 
 ## OPEN SOURCE PROJECTS
 
