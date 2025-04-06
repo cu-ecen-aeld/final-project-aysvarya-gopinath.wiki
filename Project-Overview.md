@@ -6,7 +6,7 @@
 * [Raspberry Pi 3B](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/)
 
 ## BUILD SYSTEM
- * Buildroot
+ * Buildroot is the target build system
 
 ## OPEN SOURCE PROJECTS
 * [Buildroot](https://git.busybox.net/buildroot)
