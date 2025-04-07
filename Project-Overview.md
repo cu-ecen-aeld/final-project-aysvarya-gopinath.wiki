@@ -23,10 +23,9 @@ The project aims to provide system analysis of the Raspberry Pi 3b. It captures 
 * [Busybox](https://git.busybox.net/buildroot)
 * [wpa_supplicant](https://w1.fi/wpa_supplicant/)
 
-## PREVIOUS CONTENT 
+## PREVIOUSLY DISCUSSED CONTENT 
 * Socket server application
 * Buildroot implementation
-
 
 ## NEW CONTENT 
 * Wifi implementation
@@ -35,11 +34,9 @@ The project aims to provide system analysis of the Raspberry Pi 3b. It captures 
 ## SHARED MATERIAL
 N/A
 
-## SOURCE ORGANIZATION
+## SOURCE CODE ORGANIZATION
 * [Build system](https://github.com/cu-ecen-aeld/final-project-aysvarya-gopinath)
-* [Source code](https://github.com/aysvarya-gopinath/aesd_final_project)
-
-
+* [Application code](https://github.com/aysvarya-gopinath/aesd_final_project)
 
 ## TEAM MEMBERS
 Aysvarya Gopinath
@@ -48,8 +45,7 @@ Aysvarya Gopinath
 * A compatible client to receive TCP socket data is required. App choice not finalized/tested yet.
 * Display of system metrics on the client needs proper data parsing and UI logic
 
-
-## SCHEDULE
+## SCHEDULE PAGE
 [Project schedule](https://github.com/users/aysvarya-gopinath/projects/3/views/1)
 
 
