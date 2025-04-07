@@ -4,9 +4,7 @@ The project aims to provide system analysis of the Raspberry Pi 3b. It captures 
 
 ## BLOCK DIAGRAM
 
-
-
-
+![image](https://github.com/user-attachments/assets/3cfe958b-3cd9-4439-9e21-09fe2036a600)
 
 ## HARDWARE PLATFORM
 * [Raspberry Pi 3B](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/)
