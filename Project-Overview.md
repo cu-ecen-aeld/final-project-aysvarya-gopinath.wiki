@@ -6,6 +6,12 @@ The project aims to provide system analysis of the Raspberry Pi 3b. It captures 
 
 ![image](https://github.com/user-attachments/assets/3cfe958b-3cd9-4439-9e21-09fe2036a600)
 
+## GOALS
+* Building a lightweight custom image for target hardware using  buildroot
+* Exploring Wifi/Ethernet setup on Raspberry Pi
+* Configuring the GPIO push button
+* Achieving TCP server-client model
+
 ## HARDWARE PLATFORM
 * [Raspberry Pi 3B](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/)
 
