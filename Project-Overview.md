@@ -1,7 +1,6 @@
 ## OVERVIEW
 ### Remote System Monitoring Dashboard
-
-
+The project aims to provide system analysis of the Raspberry Pi 3b. It captures various system metrics, including CPU usage, Disk IO, network activity, CPU/GPU temperature, memory usage, running processes, system uptime, and system events/logs. A GPIO push button press on the Raspberry Pi 3b triggers the system analysis, and the metrics are collected. The Raspberry Pi acts as a TCP server transmitting the collected metrics over Wifi using sockets to a remote client(e.g, a mobile app).
 
 ## BLOCK DIAGRAM
 
@@ -42,6 +41,7 @@ N/A
 Aysvarya Gopinath
 
 ## BLOCKERS IDENTIFIED
+* A compatible client to receive TCP socket data is required. App choice not finalized/tested yet.
 
 
 
