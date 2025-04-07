@@ -24,8 +24,8 @@ The project aims to provide system analysis of the Raspberry Pi 3b. It captures 
 * [wpa_supplicant](https://w1.fi/wpa_supplicant/)
 
 ## PREVIOUSLY DISCUSSED CONTENT 
-* Socket server application
-* Buildroot implementation
+* Socket server application - TCP socket server-client code from the assignments will be used.
+* Buildroot implementation -Buildroot implementation code from the assignments will be used.
 
 ## NEW CONTENT 
 * Wifi implementation
