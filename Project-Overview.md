@@ -40,11 +40,11 @@ Aysvarya Gopinath
 
 ## BLOCKERS IDENTIFIED
 * A compatible client to receive TCP socket data is required. App choice not finalized/tested yet.
-
+* Display of system metrics on the client needs proper data parsing and UI logic
 
 
 ## SCHEDULE
-
+[Project schedule](https://github.com/users/aysvarya-gopinath/projects/3/views/1)
 
 
 
