@@ -6,6 +6,10 @@ The project aims to provide system analysis of the Raspberry Pi 3b. It captures 
 
 ![image](https://github.com/user-attachments/assets/3cfe958b-3cd9-4439-9e21-09fe2036a600)
 
+UPDATED BLOCK DIAGRAM
+![aesd_final1 drawio](https://github.com/user-attachments/assets/04b491af-94b5-410a-ae17-f3df3674bfb0)
+
+
 ## GOALS
 * Building a lightweight custom image for target hardware using  buildroot
 * Exploring Wifi/Ethernet setup on Raspberry Pi
