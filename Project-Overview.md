@@ -8,6 +8,7 @@ The project aims to provide system analysis of the Raspberry Pi 3b. It captures 
 
 ## UPDATED BLOCK DIAGRAM
 ![aesd_final1 drawio](https://github.com/user-attachments/assets/7365bcf3-6c61-42d6-9945-820e1382ef4a)
+![aesd_final1 drawio](https://github.com/user-attachments/assets/80f7cb35-f89b-47f9-8250-e5be7016c173)
 
 ## GOALS
 * Building a lightweight custom image for target hardware using  buildroot
