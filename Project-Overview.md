@@ -48,6 +48,9 @@ Aysvarya Gopinath
 ## SCHEDULE PAGE
 [Project schedule](https://github.com/users/aysvarya-gopinath/projects/3/views/1)
 
+## DEMO VIDEO
+[Final Project Demo](https://github.com/cu-ecen-aeld/final-project-aysvarya-gopinath/wiki/Aysvarya's-Final-Project-Video)
+
 
 
 
