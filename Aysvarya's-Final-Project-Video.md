@@ -4,9 +4,9 @@ This page overviews my contribution to the AESD Final Project, the Remote Server
 ##  Video Outline
 The video demonstrates:
 * Code Review
-*Push button trigger to analyze system metrics and start the server that transmits data to the client
-*Wifi verification
-*Extra credit
+* Push button trigger to analyze system metrics and start the server that transmits data to the client
+* Wifi verification
+* Extra credit
 * [Link to Video](https://drive.google.com/file/d/1-H2MLYdD89j2dF7pFJLehNskQ4mEee9P/view?usp=drive_link)
 
 ##  Challenges
