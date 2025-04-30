@@ -9,12 +9,12 @@ The video demonstrates:
 * Connecting Raspberry Pi and Laptop via Ethernet/Wifi, such that the server and client are on the same network
 * Push the button to trigger analysis and start the server that transmits data to the client
 * Code Review
-* [Link to Video]()
+* [Link to Video](https://drive.google.com/file/d/1-H2MLYdD89j2dF7pFJLehNskQ4mEee9P/view?usp=drive_link)
 
 ##  Challenges
 My most difficult challenge when implementing this project were:
 * Initially, I started with Rpi 3b, so I made the required modifications in the scripts. After figuring out that my RPi 3 is not functional, while porting the code, I missed modifying the shared.sh, and my build was failing. 
-*Using wifi to connect the server and client was not established because I was using vSphere as the  client and not able to connect to server via wifi.
+*Using wifi to connect the server and client was not established because I was using vSphere as the client and not able to connect to server via wifi.
 
 ##  Lessons Learned
 The most important topics I learned from this project were:
